@@ -1,8 +1,8 @@
-# ILu LIVE — Android project
+# ILNOVA LIVE — Android project
 
-Android WebView app for the public ILu LIVE discussion page.
+Android WebView app for the public ILNOVA LIVE discussion page.
 
-- App name: ILu LIVE
+- App name: ILNOVA LIVE
 - Package: `com.idilubenda.ilulive`
 - Start page: `https://idilubendauchambuzi.com/idi-lubenda-live/`
 - Android minimum: 6.0 (API 23)
