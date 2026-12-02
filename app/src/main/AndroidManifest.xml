@@ -5,7 +5,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="ILu LIVE"
+        android:label="ILNOVA LIVE"
         android:usesCleartextTraffic="false">
 
         <activity
